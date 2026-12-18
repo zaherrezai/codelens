@@ -1,0 +1,783 @@
+{
+  "graph": {
+    "schemaVersion": "1.3.0",
+    "tier": "Tier1StaticProject",
+    "projectName": "Shop",
+    "nodes": [
+      {
+        "id": "cs:Shop.App|F:Shop.App.Checkout._calculator",
+        "kind": "Field",
+        "name": "_calculator",
+        "parentId": "cs:Shop.App|T:Shop.App.Checkout",
+        "signature": "private readonly PriceCalculator _calculator",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 146,
+          "length": 35,
+          "startLine": 8,
+          "startColumn": 38,
+          "endLine": 8,
+          "endColumn": 73
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 146,
+          "length": 11,
+          "startLine": 8,
+          "startColumn": 38,
+          "endLine": 8,
+          "endColumn": 49
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "kind": "Method",
+        "name": "Total",
+        "parentId": "cs:Shop.App|T:Shop.App.Checkout",
+        "signature": "public decimal Total(decimal net, Discount discount)",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 235,
+          "length": 97,
+          "startLine": 11,
+          "startColumn": 5,
+          "endLine": 11,
+          "endColumn": 102
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 250,
+          "length": 5,
+          "startLine": 11,
+          "startColumn": 20,
+          "endLine": 11,
+          "endColumn": 25
+        },
+        "doc": {
+          "summary": "Total for one item.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)#param:discount",
+        "kind": "Parameter",
+        "name": "discount",
+        "parentId": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "signature": "Discount discount",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 269,
+          "length": 17,
+          "startLine": 11,
+          "startColumn": 39,
+          "endLine": 11,
+          "endColumn": 56
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 278,
+          "length": 8,
+          "startLine": 11,
+          "startColumn": 48,
+          "endLine": 11,
+          "endColumn": 56
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)#param:net",
+        "kind": "Parameter",
+        "name": "net",
+        "parentId": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "signature": "decimal net",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 256,
+          "length": 11,
+          "startLine": 11,
+          "startColumn": 26,
+          "endLine": 11,
+          "endColumn": 37
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 264,
+          "length": 3,
+          "startLine": 11,
+          "startColumn": 34,
+          "endLine": 11,
+          "endColumn": 37
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "signature": "decimal",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 242,
+          "length": 7,
+          "startLine": 11,
+          "startColumn": 12,
+          "endLine": 11,
+          "endColumn": 19
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.TenPercent.Apply(System.Decimal)",
+        "kind": "Method",
+        "name": "Apply",
+        "parentId": "cs:Shop.App|T:Shop.App.TenPercent",
+        "signature": "public override decimal Apply(decimal price)",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 446,
+          "length": 61,
+          "startLine": 18,
+          "startColumn": 5,
+          "endLine": 18,
+          "endColumn": 66
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 470,
+          "length": 5,
+          "startLine": 18,
+          "startColumn": 29,
+          "endLine": 18,
+          "endColumn": 34
+        },
+        "doc": {
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": true,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.TenPercent.Apply(System.Decimal)#param:price",
+        "kind": "Parameter",
+        "name": "price",
+        "parentId": "cs:Shop.App|M:Shop.App.TenPercent.Apply(System.Decimal)",
+        "signature": "decimal price",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 476,
+          "length": 13,
+          "startLine": 18,
+          "startColumn": 35,
+          "endLine": 18,
+          "endColumn": 48
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 484,
+          "length": 5,
+          "startLine": 18,
+          "startColumn": 43,
+          "endLine": 18,
+          "endColumn": 48
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|M:Shop.App.TenPercent.Apply(System.Decimal)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Shop.App|M:Shop.App.TenPercent.Apply(System.Decimal)",
+        "signature": "decimal",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 462,
+          "length": 7,
+          "startLine": 18,
+          "startColumn": 21,
+          "endLine": 18,
+          "endColumn": 28
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|N:Shop",
+        "kind": "Namespace",
+        "name": "Shop",
+        "parentId": "cs:Shop.App|project",
+        "signature": "Shop",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|N:Shop.App",
+        "kind": "Namespace",
+        "name": "App",
+        "parentId": "cs:Shop.App|N:Shop",
+        "signature": "Shop.App",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|T:Shop.App.Checkout",
+        "kind": "Class",
+        "name": "Checkout",
+        "parentId": "cs:Shop.App|N:Shop.App",
+        "signature": "class Checkout",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 85,
+          "length": 249,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 12,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 98,
+          "length": 8,
+          "startLine": 6,
+          "startColumn": 14,
+          "endLine": 6,
+          "endColumn": 22
+        },
+        "doc": {
+          "summary": "Checkout flow.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|T:Shop.App.TenPercent",
+        "kind": "Class",
+        "name": "TenPercent",
+        "parentId": "cs:Shop.App|N:Shop.App",
+        "signature": "class TenPercent",
+        "span": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 376,
+          "length": 133,
+          "startLine": 15,
+          "startColumn": 1,
+          "endLine": 19,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 396,
+          "length": 10,
+          "startLine": 15,
+          "startColumn": 21,
+          "endLine": 15,
+          "endColumn": 31
+        },
+        "doc": {
+          "summary": "Ten percent off.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|file:Checkout.cs",
+        "kind": "File",
+        "name": "Checkout.cs",
+        "parentId": "cs:Shop.App|project",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.App|project",
+        "kind": "Project",
+        "name": "Shop.App",
+        "parentId": "sln:Shop",
+        "signature": "Microsoft.NET.Sdk",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)",
+        "kind": "Method",
+        "name": "Apply",
+        "parentId": "cs:Shop.Core|T:Shop.Core.Pricing.Discount",
+        "signature": "public abstract decimal Apply(decimal price)",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 428,
+          "length": 45,
+          "startLine": 16,
+          "startColumn": 5,
+          "endLine": 16,
+          "endColumn": 50
+        },
+        "nameSpan": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 452,
+          "length": 5,
+          "startLine": 16,
+          "startColumn": 29,
+          "endLine": 16,
+          "endColumn": 34
+        },
+        "doc": {
+          "summary": "Applies the discount.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)#param:price",
+        "kind": "Parameter",
+        "name": "price",
+        "parentId": "cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)",
+        "signature": "decimal price",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 458,
+          "length": 13,
+          "startLine": 16,
+          "startColumn": 35,
+          "endLine": 16,
+          "endColumn": 48
+        },
+        "nameSpan": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 466,
+          "length": 5,
+          "startLine": 16,
+          "startColumn": 43,
+          "endLine": 16,
+          "endColumn": 48
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)",
+        "signature": "decimal",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 444,
+          "length": 7,
+          "startLine": 16,
+          "startColumn": 21,
+          "endLine": 16,
+          "endColumn": 28
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)",
+        "kind": "Method",
+        "name": "WithVat",
+        "parentId": "cs:Shop.Core|T:Shop.Core.Pricing.PriceCalculator",
+        "signature": "public decimal WithVat(decimal net)",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 244,
+          "length": 51,
+          "startLine": 9,
+          "startColumn": 5,
+          "endLine": 9,
+          "endColumn": 56
+        },
+        "nameSpan": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 259,
+          "length": 7,
+          "startLine": 9,
+          "startColumn": 20,
+          "endLine": 9,
+          "endColumn": 27
+        },
+        "doc": {
+          "summary": "Adds VAT to a net price.",
+          "params": {
+            "net": "Net price."
+          },
+          "typeParams": {},
+          "returns": "Gross price.",
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)#param:net",
+        "kind": "Parameter",
+        "name": "net",
+        "parentId": "cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)",
+        "signature": "decimal net",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 267,
+          "length": 11,
+          "startLine": 9,
+          "startColumn": 28,
+          "endLine": 9,
+          "endColumn": 39
+        },
+        "nameSpan": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 275,
+          "length": 3,
+          "startLine": 9,
+          "startColumn": 36,
+          "endLine": 9,
+          "endColumn": 39
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)",
+        "signature": "decimal",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 251,
+          "length": 7,
+          "startLine": 9,
+          "startColumn": 12,
+          "endLine": 9,
+          "endColumn": 19
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|N:Shop",
+        "kind": "Namespace",
+        "name": "Shop",
+        "parentId": "cs:Shop.Core|project",
+        "signature": "Shop",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|N:Shop.Core",
+        "kind": "Namespace",
+        "name": "Core",
+        "parentId": "cs:Shop.Core|N:Shop",
+        "signature": "Shop.Core",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|N:Shop.Core.Pricing",
+        "kind": "Namespace",
+        "name": "Pricing",
+        "parentId": "cs:Shop.Core|N:Shop.Core",
+        "signature": "Shop.Core.Pricing",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|T:Shop.Core.Pricing.Discount",
+        "kind": "Class",
+        "name": "Discount",
+        "parentId": "cs:Shop.Core|N:Shop.Core.Pricing",
+        "signature": "class Discount",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 342,
+          "length": 133,
+          "startLine": 13,
+          "startColumn": 1,
+          "endLine": 17,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 364,
+          "length": 8,
+          "startLine": 13,
+          "startColumn": 23,
+          "endLine": 13,
+          "endColumn": 31
+        },
+        "doc": {
+          "summary": "Base for discounts.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|T:Shop.Core.Pricing.PriceCalculator",
+        "kind": "Class",
+        "name": "PriceCalculator",
+        "parentId": "cs:Shop.Core|N:Shop.Core.Pricing",
+        "signature": "class PriceCalculator",
+        "span": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 72,
+          "length": 225,
+          "startLine": 4,
+          "startColumn": 1,
+          "endLine": 10,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 85,
+          "length": 15,
+          "startLine": 4,
+          "startColumn": 14,
+          "endLine": 4,
+          "endColumn": 29
+        },
+        "doc": {
+          "summary": "Calculates prices.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|dir:Pricing",
+        "kind": "Folder",
+        "name": "Pricing",
+        "parentId": "cs:Shop.Core|project",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|file:Pricing/PriceCalculator.cs",
+        "kind": "File",
+        "name": "PriceCalculator.cs",
+        "parentId": "cs:Shop.Core|dir:Pricing",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Shop.Core|project",
+        "kind": "Project",
+        "name": "Shop.Core",
+        "parentId": "sln:Shop",
+        "signature": "Microsoft.NET.Sdk",
+        "isGenerated": false
+      },
+      {
+        "id": "sln:Shop",
+        "kind": "Solution",
+        "name": "Shop",
+        "isGenerated": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "Calls|cs:Shop.App|F:Shop.App.Checkout._calculator|cs:Shop.Core|T:Shop.Core.Pricing.PriceCalculator|Checkout.cs:160",
+        "kind": "Calls",
+        "sourceId": "cs:Shop.App|F:Shop.App.Checkout._calculator",
+        "targetId": "cs:Shop.Core|T:Shop.Core.Pricing.PriceCalculator",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 160,
+          "length": 21,
+          "startLine": 8,
+          "startColumn": 52,
+          "endLine": 8,
+          "endColumn": 73
+        },
+        "candidates": [],
+        "note": "cross-project"
+      },
+      {
+        "id": "Calls|cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)|cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)|Checkout.cs:291",
+        "kind": "Calls",
+        "sourceId": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "targetId": "cs:Shop.Core|M:Shop.Core.Pricing.Discount.Apply(System.Decimal)",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 291,
+          "length": 40,
+          "startLine": 11,
+          "startColumn": 61,
+          "endLine": 11,
+          "endColumn": 101
+        },
+        "candidates": [
+          "cs:Shop.App|M:Shop.App.TenPercent.Apply(System.Decimal)"
+        ],
+        "note": "cross-project virtual-dispatch"
+      },
+      {
+        "id": "Calls|cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)|cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)|Checkout.cs:306",
+        "kind": "Calls",
+        "sourceId": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "targetId": "cs:Shop.Core|M:Shop.Core.Pricing.PriceCalculator.WithVat(System.Decimal)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 306,
+          "length": 24,
+          "startLine": 11,
+          "startColumn": 76,
+          "endLine": 11,
+          "endColumn": 100
+        },
+        "candidates": [],
+        "note": "cross-project"
+      },
+      {
+        "id": "DeclaredIn|cs:Shop.App|T:Shop.App.Checkout|cs:Shop.App|file:Checkout.cs|Checkout.cs:85",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Shop.App|T:Shop.App.Checkout",
+        "targetId": "cs:Shop.App|file:Checkout.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 85,
+          "length": 249,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 12,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Shop.App|T:Shop.App.TenPercent|cs:Shop.App|file:Checkout.cs|Checkout.cs:376",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Shop.App|T:Shop.App.TenPercent",
+        "targetId": "cs:Shop.App|file:Checkout.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 376,
+          "length": 133,
+          "startLine": 15,
+          "startColumn": 1,
+          "endLine": 19,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Shop.Core|T:Shop.Core.Pricing.Discount|cs:Shop.Core|file:Pricing/PriceCalculator.cs|Pricing/PriceCalculator.cs:342",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Shop.Core|T:Shop.Core.Pricing.Discount",
+        "targetId": "cs:Shop.Core|file:Pricing/PriceCalculator.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 342,
+          "length": 133,
+          "startLine": 13,
+          "startColumn": 1,
+          "endLine": 17,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Shop.Core|T:Shop.Core.Pricing.PriceCalculator|cs:Shop.Core|file:Pricing/PriceCalculator.cs|Pricing/PriceCalculator.cs:72",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Shop.Core|T:Shop.Core.Pricing.PriceCalculator",
+        "targetId": "cs:Shop.Core|file:Pricing/PriceCalculator.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.Core/Pricing/PriceCalculator.cs",
+          "start": 72,
+          "length": 225,
+          "startLine": 4,
+          "startColumn": 1,
+          "endLine": 10,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "Inherits|cs:Shop.App|T:Shop.App.TenPercent|cs:Shop.Core|T:Shop.Core.Pricing.Discount|Checkout.cs:409",
+        "kind": "Inherits",
+        "sourceId": "cs:Shop.App|T:Shop.App.TenPercent",
+        "targetId": "cs:Shop.Core|T:Shop.Core.Pricing.Discount",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 409,
+          "length": 8,
+          "startLine": 15,
+          "startColumn": 34,
+          "endLine": 15,
+          "endColumn": 42
+        },
+        "candidates": []
+      },
+      {
+        "id": "ProjectReference|cs:Shop.App|project|Missing/Missing.csproj",
+        "kind": "ProjectReference",
+        "sourceId": "cs:Shop.App|project",
+        "resolution": "Unresolved",
+        "evidence": "ProjectFile",
+        "candidates": [],
+        "unresolvedText": "Missing/Missing.csproj",
+        "note": "not-in-solution"
+      },
+      {
+        "id": "ProjectReference|cs:Shop.App|project|cs:Shop.Core|project",
+        "kind": "ProjectReference",
+        "sourceId": "cs:Shop.App|project",
+        "targetId": "cs:Shop.Core|project",
+        "resolution": "Exact",
+        "evidence": "ProjectFile",
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)|cs:Shop.App|F:Shop.App.Checkout._calculator|Checkout.cs:306",
+        "kind": "Reads",
+        "sourceId": "cs:Shop.App|M:Shop.App.Checkout.Total(System.Decimal,Shop.Core.Pricing.Discount)",
+        "targetId": "cs:Shop.App|F:Shop.App.Checkout._calculator",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Shop.App/Checkout.cs",
+          "start": 306,
+          "length": 11,
+          "startLine": 11,
+          "startColumn": 76,
+          "endLine": 11,
+          "endColumn": 87
+        },
+        "candidates": []
+      }
+    ],
+    "diagnostics": []
+  },
+  "sources": {
+    "Shop.App/Checkout.cs": "using Shop.Core.Pricing;\n\nnamespace Shop.App;\n\n/// <summary>Checkout flow.</summary>\npublic class Checkout\n{\n    private readonly PriceCalculator _calculator = new PriceCalculator();\n\n    /// <summary>Total for one item.</summary>\n    public decimal Total(decimal net, Discount discount) => discount.Apply(_calculator.WithVat(net));\n}\n\n/// <summary>Ten percent off.</summary>\npublic sealed class TenPercent : Discount\n{\n    /// <inheritdoc/>\n    public override decimal Apply(decimal price) => price * 0.9m;\n}\n",
+    "Shop.Core/Pricing/PriceCalculator.cs": "namespace Shop.Core.Pricing;\n\n/// <summary>Calculates prices.</summary>\npublic class PriceCalculator\n{\n    /// <summary>Adds VAT to a net price.</summary>\n    /// <param name=\"net\">Net price.</param>\n    /// <returns>Gross price.</returns>\n    public decimal WithVat(decimal net) => net * 1.19m;\n}\n\n/// <summary>Base for discounts.</summary>\npublic abstract class Discount\n{\n    /// <summary>Applies the discount.</summary>\n    public abstract decimal Apply(decimal price);\n}\n"
+  }
+}

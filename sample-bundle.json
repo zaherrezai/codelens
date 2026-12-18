@@ -1,0 +1,3526 @@
+{
+  "graph": {
+    "schemaVersion": "1.3.0",
+    "tier": "Tier0Syntax",
+    "projectName": "Basic.Fixture",
+    "nodes": [
+      {
+        "id": "cs:Basic.Fixture|E:Basic.Services.CustomerService.Found",
+        "kind": "Event",
+        "name": "Found",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "public EventHandler<Customer>? Found",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 277,
+          "length": 5,
+          "startLine": 11,
+          "startColumn": 42,
+          "endLine": 11,
+          "endColumn": 47
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 277,
+          "length": 5,
+          "startLine": 11,
+          "startColumn": 42,
+          "endLine": 11,
+          "endColumn": 47
+        },
+        "doc": {
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": true,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|E:Basic.Services.ICustomerService.Found",
+        "kind": "Event",
+        "name": "Found",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.ICustomerService",
+        "signature": "EventHandler<Customer>? Found",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 604,
+          "length": 5,
+          "startLine": 19,
+          "startColumn": 35,
+          "endLine": 19,
+          "endColumn": 40
+        },
+        "nameSpan": {
+          "path": "Services/ICustomerService.cs",
+          "start": 604,
+          "length": 5,
+          "startLine": 19,
+          "startColumn": 35,
+          "endLine": 19,
+          "endColumn": 40
+        },
+        "doc": {
+          "summary": "Raised when a customer was found.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|F:Basic.Models.CustomerKind.Business",
+        "kind": "EnumMember",
+        "name": "Business",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.CustomerKind",
+        "signature": "Business",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1106,
+          "length": 8,
+          "startLine": 41,
+          "startColumn": 5,
+          "endLine": 41,
+          "endColumn": 13
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1106,
+          "length": 8,
+          "startLine": 41,
+          "startColumn": 5,
+          "endLine": 41,
+          "endColumn": 13
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|F:Basic.Models.CustomerKind.Regular",
+        "kind": "EnumMember",
+        "name": "Regular",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.CustomerKind",
+        "signature": "Regular",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1093,
+          "length": 7,
+          "startLine": 40,
+          "startColumn": 5,
+          "endLine": 40,
+          "endColumn": 12
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1093,
+          "length": 7,
+          "startLine": 40,
+          "startColumn": 5,
+          "endLine": 40,
+          "endColumn": 12
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|F:Basic.Services.CustomerService._customers",
+        "kind": "Field",
+        "name": "_customers",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "private readonly List<Customer> _customers",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 193,
+          "length": 18,
+          "startLine": 8,
+          "startColumn": 37,
+          "endLine": 8,
+          "endColumn": 55
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 193,
+          "length": 10,
+          "startLine": 8,
+          "startColumn": 37,
+          "endLine": 8,
+          "endColumn": 47
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|F:Basic.ShopApp._service",
+        "kind": "Field",
+        "name": "_service",
+        "parentId": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "signature": "private readonly ICustomerService _service",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 170,
+          "length": 8,
+          "startLine": 9,
+          "startColumn": 39,
+          "endLine": 9,
+          "endColumn": 47
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 170,
+          "length": 8,
+          "startLine": 9,
+          "startColumn": 39,
+          "endLine": 9,
+          "endColumn": 47
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Address.#ctor(System.String)",
+        "kind": "Constructor",
+        "name": ".ctor",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Address",
+        "signature": "public Address(string City)",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1202,
+          "length": 35,
+          "startLine": 46,
+          "startColumn": 1,
+          "endLine": 46,
+          "endColumn": 36
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1216,
+          "length": 7,
+          "startLine": 46,
+          "startColumn": 15,
+          "endLine": 46,
+          "endColumn": 22
+        },
+        "doc": {
+          "summary": "A postal address.",
+          "params": {
+            "City": "City name."
+          },
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Address.#ctor(System.String)#param:City",
+        "kind": "Parameter",
+        "name": "City",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Address.#ctor(System.String)",
+        "signature": "string City",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1224,
+          "length": 11,
+          "startLine": 46,
+          "startColumn": 23,
+          "endLine": 46,
+          "endColumn": 34
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1231,
+          "length": 4,
+          "startLine": 46,
+          "startColumn": 30,
+          "endLine": 46,
+          "endColumn": 34
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)",
+        "kind": "Constructor",
+        "name": ".ctor",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "signature": "public Customer(int id, string name)",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 312,
+          "length": 86,
+          "startLine": 10,
+          "startColumn": 5,
+          "endLine": 14,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 319,
+          "length": 8,
+          "startLine": 10,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 20
+        },
+        "doc": {
+          "summary": "Creates a customer.",
+          "params": {
+            "id": "Unique identifier.",
+            "name": "Display name."
+          },
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)#param:id",
+        "kind": "Parameter",
+        "name": "id",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)",
+        "signature": "int id",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 328,
+          "length": 6,
+          "startLine": 10,
+          "startColumn": 21,
+          "endLine": 10,
+          "endColumn": 27
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 332,
+          "length": 2,
+          "startLine": 10,
+          "startColumn": 25,
+          "endLine": 10,
+          "endColumn": 27
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)#param:name",
+        "kind": "Parameter",
+        "name": "name",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)",
+        "signature": "string name",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 336,
+          "length": 11,
+          "startLine": 10,
+          "startColumn": 29,
+          "endLine": 10,
+          "endColumn": 40
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 343,
+          "length": 4,
+          "startLine": 10,
+          "startColumn": 36,
+          "endLine": 10,
+          "endColumn": 40
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+        "kind": "Method",
+        "name": "Describe",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "signature": "public virtual string Describe()",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 672,
+          "length": 52,
+          "startLine": 24,
+          "startColumn": 5,
+          "endLine": 24,
+          "endColumn": 57
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 694,
+          "length": 8,
+          "startLine": 24,
+          "startColumn": 27,
+          "endLine": 24,
+          "endColumn": 35
+        },
+        "doc": {
+          "summary": "Describes the customer.",
+          "params": {},
+          "typeParams": {},
+          "returns": "A short description.",
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+        "signature": "string",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 687,
+          "length": 6,
+          "startLine": 24,
+          "startColumn": 20,
+          "endLine": 24,
+          "endColumn": 26
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "kind": "Constructor",
+        "name": ".ctor",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer.Vip",
+        "signature": "public Vip(int id, string name)",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 860,
+          "length": 52,
+          "startLine": 30,
+          "startColumn": 9,
+          "endLine": 30,
+          "endColumn": 61
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 867,
+          "length": 3,
+          "startLine": 30,
+          "startColumn": 16,
+          "endLine": 30,
+          "endColumn": 19
+        },
+        "doc": {
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": true,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)#param:id",
+        "kind": "Parameter",
+        "name": "id",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "signature": "int id",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 871,
+          "length": 6,
+          "startLine": 30,
+          "startColumn": 20,
+          "endLine": 30,
+          "endColumn": 26
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 875,
+          "length": 2,
+          "startLine": 30,
+          "startColumn": 24,
+          "endLine": 30,
+          "endColumn": 26
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)#param:name",
+        "kind": "Parameter",
+        "name": "name",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "signature": "string name",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 879,
+          "length": 11,
+          "startLine": 30,
+          "startColumn": 28,
+          "endLine": 30,
+          "endColumn": 39
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 886,
+          "length": 4,
+          "startLine": 30,
+          "startColumn": 35,
+          "endLine": 30,
+          "endColumn": 39
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe",
+        "kind": "Method",
+        "name": "Describe",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer.Vip",
+        "signature": "public override string Describe()",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 948,
+          "length": 62,
+          "startLine": 33,
+          "startColumn": 9,
+          "endLine": 33,
+          "endColumn": 71
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 971,
+          "length": 8,
+          "startLine": 33,
+          "startColumn": 32,
+          "endLine": 33,
+          "endColumn": 40
+        },
+        "doc": {
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": true,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe",
+        "signature": "string",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 964,
+          "length": 6,
+          "startLine": 33,
+          "startColumn": 25,
+          "endLine": 33,
+          "endColumn": 31
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)",
+        "kind": "Method",
+        "name": "Add",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "public void Add(Customer customer)",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 821,
+          "length": 63,
+          "startLine": 31,
+          "startColumn": 5,
+          "endLine": 31,
+          "endColumn": 68
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 833,
+          "length": 3,
+          "startLine": 31,
+          "startColumn": 17,
+          "endLine": 31,
+          "endColumn": 20
+        },
+        "doc": {
+          "summary": "Adds a customer.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)#param:customer",
+        "kind": "Parameter",
+        "name": "customer",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)",
+        "signature": "Customer customer",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 837,
+          "length": 17,
+          "startLine": 31,
+          "startColumn": 21,
+          "endLine": 31,
+          "endColumn": 38
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 846,
+          "length": 8,
+          "startLine": 31,
+          "startColumn": 30,
+          "endLine": 31,
+          "endColumn": 38
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export",
+        "kind": "Method",
+        "name": "Export",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "public string Export()",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 246,
+          "length": 66,
+          "startLine": 10,
+          "startColumn": 5,
+          "endLine": 10,
+          "endColumn": 71
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 260,
+          "length": 6,
+          "startLine": 10,
+          "startColumn": 19,
+          "endLine": 10,
+          "endColumn": 25
+        },
+        "doc": {
+          "summary": "Exports all customers as JSON.",
+          "params": {},
+          "typeParams": {},
+          "remarks": "Uses a package that is not resolved at Tier 0.",
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export",
+        "signature": "string",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 253,
+          "length": 6,
+          "startLine": 10,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 18
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "kind": "Method",
+        "name": "Find",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "public Customer? Find(int id)",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 311,
+          "length": 198,
+          "startLine": 14,
+          "startColumn": 5,
+          "endLine": 20,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 328,
+          "length": 4,
+          "startLine": 14,
+          "startColumn": 22,
+          "endLine": 14,
+          "endColumn": 26
+        },
+        "doc": {
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": true,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)#param:id",
+        "kind": "Parameter",
+        "name": "id",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "signature": "int id",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 333,
+          "length": 6,
+          "startLine": 14,
+          "startColumn": 27,
+          "endLine": 14,
+          "endColumn": 33
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 337,
+          "length": 2,
+          "startLine": 14,
+          "startColumn": 31,
+          "endLine": 14,
+          "endColumn": 33
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "signature": "Customer?",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 318,
+          "length": 9,
+          "startLine": 14,
+          "startColumn": 12,
+          "endLine": 14,
+          "endColumn": 21
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "kind": "Method",
+        "name": "Find",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "public Customer? Find(string name)",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 537,
+          "length": 234,
+          "startLine": 23,
+          "startColumn": 5,
+          "endLine": 28,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 554,
+          "length": 4,
+          "startLine": 23,
+          "startColumn": 22,
+          "endLine": 23,
+          "endColumn": 26
+        },
+        "doc": {
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": true,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)#param:name",
+        "kind": "Parameter",
+        "name": "name",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "signature": "string name",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 559,
+          "length": 11,
+          "startLine": 23,
+          "startColumn": 27,
+          "endLine": 23,
+          "endColumn": 38
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 566,
+          "length": 4,
+          "startLine": 23,
+          "startColumn": 34,
+          "endLine": 23,
+          "endColumn": 38
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "signature": "Customer?",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 544,
+          "length": 9,
+          "startLine": 23,
+          "startColumn": 12,
+          "endLine": 23,
+          "endColumn": 21
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "kind": "Method",
+        "name": "Normalize",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "private static string Normalize(string value)",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 890,
+          "length": 62,
+          "startLine": 33,
+          "startColumn": 5,
+          "endLine": 33,
+          "endColumn": 67
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 912,
+          "length": 9,
+          "startLine": 33,
+          "startColumn": 27,
+          "endLine": 33,
+          "endColumn": 36
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value",
+        "kind": "Parameter",
+        "name": "value",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "signature": "string value",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 922,
+          "length": 12,
+          "startLine": 33,
+          "startColumn": 37,
+          "endLine": 33,
+          "endColumn": 49
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 929,
+          "length": 5,
+          "startLine": 33,
+          "startColumn": 44,
+          "endLine": 33,
+          "endColumn": 49
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "signature": "string",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 905,
+          "length": 6,
+          "startLine": 33,
+          "startColumn": 20,
+          "endLine": 33,
+          "endColumn": 26
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "kind": "Method",
+        "name": "Normalize",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "private static string Normalize(string value, bool upper)",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 958,
+          "length": 124,
+          "startLine": 35,
+          "startColumn": 5,
+          "endLine": 35,
+          "endColumn": 129
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 980,
+          "length": 9,
+          "startLine": 35,
+          "startColumn": 27,
+          "endLine": 35,
+          "endColumn": 36
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)#param:upper",
+        "kind": "Parameter",
+        "name": "upper",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "signature": "bool upper",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 1004,
+          "length": 10,
+          "startLine": 35,
+          "startColumn": 51,
+          "endLine": 35,
+          "endColumn": 61
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 1009,
+          "length": 5,
+          "startLine": 35,
+          "startColumn": 56,
+          "endLine": 35,
+          "endColumn": 61
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)#param:value",
+        "kind": "Parameter",
+        "name": "value",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "signature": "string value",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 990,
+          "length": 12,
+          "startLine": 35,
+          "startColumn": 37,
+          "endLine": 35,
+          "endColumn": 49
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.cs",
+          "start": 997,
+          "length": 5,
+          "startLine": 35,
+          "startColumn": 44,
+          "endLine": 35,
+          "endColumn": 49
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "signature": "string",
+        "span": {
+          "path": "Services/CustomerService.cs",
+          "start": 973,
+          "length": 6,
+          "startLine": 35,
+          "startColumn": 20,
+          "endLine": 35,
+          "endColumn": 26
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "kind": "Method",
+        "name": "SaveAsync",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "signature": "public Task SaveAsync(string path, CancellationToken ct)",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 363,
+          "length": 132,
+          "startLine": 13,
+          "startColumn": 5,
+          "endLine": 16,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 381,
+          "length": 9,
+          "startLine": 13,
+          "startColumn": 23,
+          "endLine": 13,
+          "endColumn": 32
+        },
+        "doc": {
+          "summary": "Saves the export.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)#param:ct",
+        "kind": "Parameter",
+        "name": "ct",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "signature": "CancellationToken ct",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 404,
+          "length": 20,
+          "startLine": 13,
+          "startColumn": 46,
+          "endLine": 13,
+          "endColumn": 66
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 422,
+          "length": 2,
+          "startLine": 13,
+          "startColumn": 64,
+          "endLine": 13,
+          "endColumn": 66
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)#param:path",
+        "kind": "Parameter",
+        "name": "path",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "signature": "string path",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 391,
+          "length": 11,
+          "startLine": 13,
+          "startColumn": 33,
+          "endLine": 13,
+          "endColumn": 44
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 398,
+          "length": 4,
+          "startLine": 13,
+          "startColumn": 40,
+          "endLine": 13,
+          "endColumn": 44
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "signature": "Task",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 376,
+          "length": 4,
+          "startLine": 13,
+          "startColumn": 18,
+          "endLine": 13,
+          "endColumn": 22
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "kind": "Method",
+        "name": "Require",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.Extensions",
+        "signature": "public static Customer Require<TService>(TService service, int id)",
+        "span": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 446,
+          "length": 222,
+          "startLine": 11,
+          "startColumn": 5,
+          "endLine": 13,
+          "endColumn": 96
+        },
+        "nameSpan": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 482,
+          "length": 7,
+          "startLine": 11,
+          "startColumn": 41,
+          "endLine": 11,
+          "endColumn": 48
+        },
+        "doc": {
+          "summary": "Finds a customer or throws.",
+          "params": {
+            "service": "The service.",
+            "id": "The id."
+          },
+          "typeParams": {
+            "TService": "The service type."
+          },
+          "exceptions": [
+            {
+              "cref": "System.InvalidOperationException",
+              "description": "No customer has this id."
+            }
+          ],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#param:id",
+        "kind": "Parameter",
+        "name": "id",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "signature": "int id",
+        "span": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 523,
+          "length": 6,
+          "startLine": 11,
+          "startColumn": 82,
+          "endLine": 11,
+          "endColumn": 88
+        },
+        "nameSpan": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 527,
+          "length": 2,
+          "startLine": 11,
+          "startColumn": 86,
+          "endLine": 11,
+          "endColumn": 88
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#param:service",
+        "kind": "Parameter",
+        "name": "service",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "signature": "TService service",
+        "span": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 500,
+          "length": 21,
+          "startLine": 11,
+          "startColumn": 59,
+          "endLine": 11,
+          "endColumn": 80
+        },
+        "nameSpan": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 514,
+          "length": 7,
+          "startLine": 11,
+          "startColumn": 73,
+          "endLine": 11,
+          "endColumn": 80
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "signature": "Customer",
+        "span": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 460,
+          "length": 21,
+          "startLine": 11,
+          "startColumn": 19,
+          "endLine": 11,
+          "endColumn": 40
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)",
+        "kind": "Method",
+        "name": "Find",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.ICustomerService",
+        "signature": "Customer? Find(int id)",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 270,
+          "length": 23,
+          "startLine": 11,
+          "startColumn": 5,
+          "endLine": 11,
+          "endColumn": 28
+        },
+        "nameSpan": {
+          "path": "Services/ICustomerService.cs",
+          "start": 280,
+          "length": 4,
+          "startLine": 11,
+          "startColumn": 15,
+          "endLine": 11,
+          "endColumn": 19
+        },
+        "doc": {
+          "summary": "Finds a customer by id.",
+          "params": {
+            "id": "The id."
+          },
+          "typeParams": {},
+          "returns": "The customer, or null.",
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)#param:id",
+        "kind": "Parameter",
+        "name": "id",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)",
+        "signature": "int id",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 285,
+          "length": 6,
+          "startLine": 11,
+          "startColumn": 20,
+          "endLine": 11,
+          "endColumn": 26
+        },
+        "nameSpan": {
+          "path": "Services/ICustomerService.cs",
+          "start": 289,
+          "length": 2,
+          "startLine": 11,
+          "startColumn": 24,
+          "endLine": 11,
+          "endColumn": 26
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)",
+        "signature": "Customer?",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 270,
+          "length": 9,
+          "startLine": 11,
+          "startColumn": 5,
+          "endLine": 11,
+          "endColumn": 14
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)",
+        "kind": "Method",
+        "name": "Find",
+        "parentId": "cs:Basic.Fixture|T:Basic.Services.ICustomerService",
+        "signature": "Customer? Find(string name)",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 479,
+          "length": 28,
+          "startLine": 16,
+          "startColumn": 5,
+          "endLine": 16,
+          "endColumn": 33
+        },
+        "nameSpan": {
+          "path": "Services/ICustomerService.cs",
+          "start": 489,
+          "length": 4,
+          "startLine": 16,
+          "startColumn": 15,
+          "endLine": 16,
+          "endColumn": 19
+        },
+        "doc": {
+          "summary": "Finds a customer by name.",
+          "params": {
+            "name": "The name."
+          },
+          "typeParams": {},
+          "exceptions": [
+            {
+              "cref": "System.ArgumentException",
+              "description": "The name is empty."
+            }
+          ],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)#param:name",
+        "kind": "Parameter",
+        "name": "name",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)",
+        "signature": "string name",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 494,
+          "length": 11,
+          "startLine": 16,
+          "startColumn": 20,
+          "endLine": 16,
+          "endColumn": 31
+        },
+        "nameSpan": {
+          "path": "Services/ICustomerService.cs",
+          "start": 501,
+          "length": 4,
+          "startLine": 16,
+          "startColumn": 27,
+          "endLine": 16,
+          "endColumn": 31
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)",
+        "signature": "Customer?",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 479,
+          "length": 9,
+          "startLine": 16,
+          "startColumn": 5,
+          "endLine": 16,
+          "endColumn": 14
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)",
+        "kind": "Constructor",
+        "name": ".ctor",
+        "parentId": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "signature": "public ShopApp(ICustomerService service)",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 229,
+          "length": 115,
+          "startLine": 12,
+          "startColumn": 5,
+          "endLine": 16,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 236,
+          "length": 7,
+          "startLine": 12,
+          "startColumn": 12,
+          "endLine": 12,
+          "endColumn": 19
+        },
+        "doc": {
+          "summary": "Creates the app.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)#param:service",
+        "kind": "Parameter",
+        "name": "service",
+        "parentId": "cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)",
+        "signature": "ICustomerService service",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 244,
+          "length": 24,
+          "startLine": 12,
+          "startColumn": 20,
+          "endLine": 12,
+          "endColumn": 44
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 261,
+          "length": 7,
+          "startLine": 12,
+          "startColumn": 37,
+          "endLine": 12,
+          "endColumn": 44
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.Helper.Ping",
+        "kind": "Method",
+        "name": "Ping",
+        "parentId": "cs:Basic.Fixture|T:Basic.ShopApp.Helper",
+        "signature": "public void Ping()",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 921,
+          "length": 22,
+          "startLine": 35,
+          "startColumn": 9,
+          "endLine": 35,
+          "endColumn": 31
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 933,
+          "length": 4,
+          "startLine": 35,
+          "startColumn": 21,
+          "endLine": 35,
+          "endColumn": 25
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)",
+        "kind": "Method",
+        "name": "OnFound",
+        "parentId": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "signature": "private void OnFound(object? sender, Customer customer)",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 781,
+          "length": 92,
+          "startLine": 31,
+          "startColumn": 5,
+          "endLine": 31,
+          "endColumn": 97
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 794,
+          "length": 7,
+          "startLine": 31,
+          "startColumn": 18,
+          "endLine": 31,
+          "endColumn": 25
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)#param:customer",
+        "kind": "Parameter",
+        "name": "customer",
+        "parentId": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)",
+        "signature": "Customer customer",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 818,
+          "length": 17,
+          "startLine": 31,
+          "startColumn": 42,
+          "endLine": 31,
+          "endColumn": 59
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 827,
+          "length": 8,
+          "startLine": 31,
+          "startColumn": 51,
+          "endLine": 31,
+          "endColumn": 59
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)#param:sender",
+        "kind": "Parameter",
+        "name": "sender",
+        "parentId": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)",
+        "signature": "object? sender",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 802,
+          "length": 14,
+          "startLine": 31,
+          "startColumn": 26,
+          "endLine": 31,
+          "endColumn": 40
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 810,
+          "length": 6,
+          "startLine": 31,
+          "startColumn": 34,
+          "endLine": 31,
+          "endColumn": 40
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "kind": "Method",
+        "name": "Run",
+        "parentId": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "signature": "public string Run()",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 394,
+          "length": 381,
+          "startLine": 19,
+          "startColumn": 5,
+          "endLine": 29,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 408,
+          "length": 3,
+          "startLine": 19,
+          "startColumn": 19,
+          "endLine": 19,
+          "endColumn": 22
+        },
+        "doc": {
+          "summary": "Runs one lookup.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|M:Basic.ShopApp.Run#return",
+        "kind": "ReturnValue",
+        "name": "return",
+        "parentId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "signature": "string",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 401,
+          "length": 6,
+          "startLine": 19,
+          "startColumn": 12,
+          "endLine": 19,
+          "endColumn": 18
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|N:Basic",
+        "kind": "Namespace",
+        "name": "Basic",
+        "parentId": "cs:Basic.Fixture|project",
+        "signature": "Basic",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|N:Basic.Models",
+        "kind": "Namespace",
+        "name": "Models",
+        "parentId": "cs:Basic.Fixture|N:Basic",
+        "signature": "Basic.Models",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|N:Basic.Services",
+        "kind": "Namespace",
+        "name": "Services",
+        "parentId": "cs:Basic.Fixture|N:Basic",
+        "signature": "Basic.Services",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|P:Basic.Models.Address.City",
+        "kind": "Property",
+        "name": "City",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Address",
+        "signature": "public string City { get; init; }",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1224,
+          "length": 11,
+          "startLine": 46,
+          "startColumn": 23,
+          "endLine": 46,
+          "endColumn": 34
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1231,
+          "length": 4,
+          "startLine": 46,
+          "startColumn": 30,
+          "endLine": 46,
+          "endColumn": 34
+        },
+        "doc": {
+          "summary": "City name.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|P:Basic.Models.Customer.Id",
+        "kind": "Property",
+        "name": "Id",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "signature": "public int Id { get; }",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 450,
+          "length": 22,
+          "startLine": 17,
+          "startColumn": 5,
+          "endLine": 17,
+          "endColumn": 27
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 461,
+          "length": 2,
+          "startLine": 17,
+          "startColumn": 16,
+          "endLine": 17,
+          "endColumn": 18
+        },
+        "doc": {
+          "summary": "Unique identifier.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|P:Basic.Models.Customer.Name",
+        "kind": "Property",
+        "name": "Name",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "signature": "public string Name { get; set; }",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 535,
+          "length": 32,
+          "startLine": 20,
+          "startColumn": 5,
+          "endLine": 20,
+          "endColumn": 37
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 549,
+          "length": 4,
+          "startLine": 20,
+          "startColumn": 19,
+          "endLine": 20,
+          "endColumn": 23
+        },
+        "doc": {
+          "summary": "Display name; may be renamed.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Models.Address",
+        "kind": "Record",
+        "name": "Address",
+        "parentId": "cs:Basic.Fixture|N:Basic.Models",
+        "signature": "record Address",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1202,
+          "length": 35,
+          "startLine": 46,
+          "startColumn": 1,
+          "endLine": 46,
+          "endColumn": 36
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1216,
+          "length": 7,
+          "startLine": 46,
+          "startColumn": 15,
+          "endLine": 46,
+          "endColumn": 22
+        },
+        "doc": {
+          "summary": "A postal address.",
+          "params": {
+            "City": "City name."
+          },
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "kind": "Class",
+        "name": "Customer",
+        "parentId": "cs:Basic.Fixture|N:Basic.Models",
+        "signature": "class Customer",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 136,
+          "length": 882,
+          "startLine": 5,
+          "startColumn": 1,
+          "endLine": 35,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 149,
+          "length": 8,
+          "startLine": 5,
+          "startColumn": 14,
+          "endLine": 5,
+          "endColumn": 22
+        },
+        "doc": {
+          "summary": "A customer of the shop.",
+          "params": {},
+          "typeParams": {},
+          "remarks": "Immutable except for Basic.Models.Customer.Name.",
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Models.Customer.Vip",
+        "kind": "Class",
+        "name": "Vip",
+        "parentId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "signature": "class Customer.Vip",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 785,
+          "length": 231,
+          "startLine": 27,
+          "startColumn": 5,
+          "endLine": 34,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 805,
+          "length": 3,
+          "startLine": 27,
+          "startColumn": 25,
+          "endLine": 27,
+          "endColumn": 28
+        },
+        "doc": {
+          "summary": "A customer with a discount.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Models.CustomerKind",
+        "kind": "Enum",
+        "name": "CustomerKind",
+        "parentId": "cs:Basic.Fixture|N:Basic.Models",
+        "signature": "enum CustomerKind",
+        "span": {
+          "path": "Models/Customer.cs",
+          "start": 1062,
+          "length": 55,
+          "startLine": 38,
+          "startColumn": 1,
+          "endLine": 42,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Models/Customer.cs",
+          "start": 1074,
+          "length": 12,
+          "startLine": 38,
+          "startColumn": 13,
+          "endLine": 38,
+          "endColumn": 25
+        },
+        "doc": {
+          "summary": "Customer category.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "kind": "Class",
+        "name": "CustomerService",
+        "parentId": "cs:Basic.Fixture|N:Basic.Services",
+        "signature": "class CustomerService",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 71,
+          "length": 426,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 17,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 92,
+          "length": 15,
+          "startLine": 6,
+          "startColumn": 22,
+          "endLine": 6,
+          "endColumn": 37
+        },
+        "doc": {
+          "summary": "In-memory customer service.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Services.Extensions",
+        "kind": "Class",
+        "name": "Extensions",
+        "parentId": "cs:Basic.Fixture|N:Basic.Services",
+        "signature": "class Extensions",
+        "span": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 108,
+          "length": 562,
+          "startLine": 4,
+          "startColumn": 1,
+          "endLine": 14,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 128,
+          "length": 10,
+          "startLine": 4,
+          "startColumn": 21,
+          "endLine": 4,
+          "endColumn": 31
+        },
+        "doc": {
+          "summary": "Helpers that live in another folder than their namespace.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.Services.ICustomerService",
+        "kind": "Interface",
+        "name": "ICustomerService",
+        "parentId": "cs:Basic.Fixture|N:Basic.Services",
+        "signature": "interface ICustomerService",
+        "span": {
+          "path": "Services/ICustomerService.cs",
+          "start": 88,
+          "length": 524,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 20,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "Services/ICustomerService.cs",
+          "start": 105,
+          "length": 16,
+          "startLine": 6,
+          "startColumn": 18,
+          "endLine": 6,
+          "endColumn": 34
+        },
+        "doc": {
+          "summary": "Finds customers.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "kind": "Class",
+        "name": "ShopApp",
+        "parentId": "cs:Basic.Fixture|N:Basic",
+        "signature": "class ShopApp",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 109,
+          "length": 842,
+          "startLine": 7,
+          "startColumn": 1,
+          "endLine": 37,
+          "endColumn": 2
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 122,
+          "length": 7,
+          "startLine": 7,
+          "startColumn": 14,
+          "endLine": 7,
+          "endColumn": 21
+        },
+        "doc": {
+          "summary": "Entry point of the shop.",
+          "params": {},
+          "typeParams": {},
+          "exceptions": [],
+          "inheritDoc": false,
+          "source": "Claimed"
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|T:Basic.ShopApp.Helper",
+        "kind": "Class",
+        "name": "Helper",
+        "parentId": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "signature": "class ShopApp.Helper",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 879,
+          "length": 70,
+          "startLine": 33,
+          "startColumn": 5,
+          "endLine": 36,
+          "endColumn": 6
+        },
+        "nameSpan": {
+          "path": "App/ShopApp.cs",
+          "start": 900,
+          "length": 6,
+          "startLine": 33,
+          "startColumn": 26,
+          "endLine": 33,
+          "endColumn": 32
+        },
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|dir:App",
+        "kind": "Folder",
+        "name": "App",
+        "parentId": "cs:Basic.Fixture|project",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|dir:Infrastructure",
+        "kind": "Folder",
+        "name": "Infrastructure",
+        "parentId": "cs:Basic.Fixture|project",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|dir:Models",
+        "kind": "Folder",
+        "name": "Models",
+        "parentId": "cs:Basic.Fixture|project",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|dir:Services",
+        "kind": "Folder",
+        "name": "Services",
+        "parentId": "cs:Basic.Fixture|project",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|file:App/ShopApp.cs",
+        "kind": "File",
+        "name": "ShopApp.cs",
+        "parentId": "cs:Basic.Fixture|dir:App",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|file:Infrastructure/Extensions.cs",
+        "kind": "File",
+        "name": "Extensions.cs",
+        "parentId": "cs:Basic.Fixture|dir:Infrastructure",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|file:Models/Customer.cs",
+        "kind": "File",
+        "name": "Customer.cs",
+        "parentId": "cs:Basic.Fixture|dir:Models",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|file:Services/CustomerService.Export.cs",
+        "kind": "File",
+        "name": "CustomerService.Export.cs",
+        "parentId": "cs:Basic.Fixture|dir:Services",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|file:Services/CustomerService.cs",
+        "kind": "File",
+        "name": "CustomerService.cs",
+        "parentId": "cs:Basic.Fixture|dir:Services",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|file:Services/ICustomerService.cs",
+        "kind": "File",
+        "name": "ICustomerService.cs",
+        "parentId": "cs:Basic.Fixture|dir:Services",
+        "isGenerated": false
+      },
+      {
+        "id": "cs:Basic.Fixture|project",
+        "kind": "Project",
+        "name": "Basic.Fixture",
+        "signature": "Microsoft.NET.Sdk",
+        "isGenerated": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "Calls|cs:Basic.Fixture|F:Basic.Services.CustomerService._customers|cs-ext:M:System.Collections.Generic.List`1.#ctor|Services/CustomerService.cs:206",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|F:Basic.Services.CustomerService._customers",
+        "targetId": "cs-ext:M:System.Collections.Generic.List`1.#ctor",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 206,
+          "length": 5,
+          "startLine": 8,
+          "startColumn": 50,
+          "endLine": 8,
+          "endColumn": 55
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)|cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)|Models/Customer.cs:892",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 892,
+          "length": 16,
+          "startLine": 30,
+          "startColumn": 41,
+          "endLine": 30,
+          "endColumn": 57
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe|cs:Basic.Fixture|M:Basic.Models.Customer.Describe|Models/Customer.cs:994",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 994,
+          "length": 15,
+          "startLine": 33,
+          "startColumn": 55,
+          "endLine": 33,
+          "endColumn": 70
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)|cs-ext:M:System.Collections.Generic.List`1.Add(`0)|Services/CustomerService.cs:859",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)",
+        "targetId": "cs-ext:M:System.Collections.Generic.List`1.Add(`0)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 859,
+          "length": 24,
+          "startLine": 31,
+          "startColumn": 43,
+          "endLine": 31,
+          "endColumn": 67
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Export|JsonConvert.SerializeObject|Services/CustomerService.Export.cs:272",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export",
+        "resolution": "Unresolved",
+        "evidence": "SyntaxOnly",
+        "site": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 272,
+          "length": 39,
+          "startLine": 10,
+          "startColumn": 31,
+          "endLine": 10,
+          "endColumn": 70
+        },
+        "candidates": [],
+        "unresolvedText": "JsonConvert.SerializeObject"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)|Found?.Invoke|Services/CustomerService.cs:460",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "resolution": "Unresolved",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 460,
+          "length": 20,
+          "startLine": 18,
+          "startColumn": 19,
+          "endLine": 18,
+          "endColumn": 39
+        },
+        "candidates": [],
+        "unresolvedText": "Found?.Invoke",
+        "note": "delegate-invoke"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)|cs-ext:M:System.Linq.Enumerable.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},System.Func{``0,System.Boolean})|Services/CustomerService.cs:367",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "targetId": "cs-ext:M:System.Linq.Enumerable.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},System.Func{``0,System.Boolean})",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 367,
+          "length": 42,
+          "startLine": 16,
+          "startColumn": 21,
+          "endLine": 16,
+          "endColumn": 63
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs-ext:M:System.ArgumentException.#ctor(System.String,System.String)|Services/CustomerService.cs:641",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs-ext:M:System.ArgumentException.#ctor(System.String,System.String)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 641,
+          "length": 49,
+          "startLine": 26,
+          "startColumn": 19,
+          "endLine": 26,
+          "endColumn": 68
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs-ext:M:System.Linq.Enumerable.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},System.Func{``0,System.Boolean})|Services/CustomerService.cs:707",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs-ext:M:System.Linq.Enumerable.FirstOrDefault``1(System.Collections.Generic.IEnumerable{``0},System.Func{``0,System.Boolean})",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 707,
+          "length": 57,
+          "startLine": 27,
+          "startColumn": 16,
+          "endLine": 27,
+          "endColumn": 73
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs-ext:M:System.String.IsNullOrWhiteSpace(System.String)|Services/CustomerService.cs:590",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs-ext:M:System.String.IsNullOrWhiteSpace(System.String)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 590,
+          "length": 31,
+          "startLine": 25,
+          "startColumn": 13,
+          "endLine": 25,
+          "endColumn": 44
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)|Services/CustomerService.cs:748",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 748,
+          "length": 15,
+          "startLine": 27,
+          "startColumn": 57,
+          "endLine": 27,
+          "endColumn": 72
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)|cs-ext:M:System.String.Trim|Services/CustomerService.cs:939",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "targetId": "cs-ext:M:System.String.Trim",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 939,
+          "length": 12,
+          "startLine": 33,
+          "startColumn": 54,
+          "endLine": 33,
+          "endColumn": 66
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|cs-ext:M:System.String.ToUpperInvariant|Services/CustomerService.cs:1027",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "targetId": "cs-ext:M:System.String.ToUpperInvariant",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1027,
+          "length": 35,
+          "startLine": 35,
+          "startColumn": 74,
+          "endLine": 35,
+          "endColumn": 109
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)|Services/CustomerService.cs:1027",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1027,
+          "length": 16,
+          "startLine": 35,
+          "startColumn": 74,
+          "endLine": 35,
+          "endColumn": 90
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)|Services/CustomerService.cs:1065",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1065,
+          "length": 16,
+          "startLine": 35,
+          "startColumn": 112,
+          "endLine": 35,
+          "endColumn": 128
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)|cs-ext:M:System.IO.File.WriteAllTextAsync(System.String,System.String,System.Threading.CancellationToken)|Services/CustomerService.Export.cs:446",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "targetId": "cs-ext:M:System.IO.File.WriteAllTextAsync(System.String,System.String,System.Threading.CancellationToken)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 446,
+          "length": 42,
+          "startLine": 15,
+          "startColumn": 15,
+          "endLine": 15,
+          "endColumn": 57
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Export|Services/CustomerService.Export.cs:475",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 475,
+          "length": 8,
+          "startLine": 15,
+          "startColumn": 44,
+          "endLine": 15,
+          "endColumn": 52
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)|cs-ext:M:System.InvalidOperationException.#ctor(System.String)|Infrastructure/Extensions.cs:610",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "targetId": "cs-ext:M:System.InvalidOperationException.#ctor(System.String)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 610,
+          "length": 57,
+          "startLine": 13,
+          "startColumn": 38,
+          "endLine": 13,
+          "endColumn": 95
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)|cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)|Infrastructure/Extensions.cs:584",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 584,
+          "length": 16,
+          "startLine": 13,
+          "startColumn": 12,
+          "endLine": 13,
+          "endColumn": 28
+        },
+        "candidates": [
+          "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)"
+        ],
+        "note": "virtual-dispatch"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)|cs-ext:M:System.Console.WriteLine(System.String)|App/ShopApp.cs:840",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)",
+        "targetId": "cs-ext:M:System.Console.WriteLine(System.String)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 840,
+          "length": 32,
+          "startLine": 31,
+          "startColumn": 64,
+          "endLine": 31,
+          "endColumn": 96
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|MissingHelper.Format|App/ShopApp.cs:742",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "resolution": "Unresolved",
+        "evidence": "SyntaxOnly",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 742,
+          "length": 26,
+          "startLine": 28,
+          "startColumn": 46,
+          "endLine": 28,
+          "endColumn": 72
+        },
+        "candidates": [],
+        "unresolvedText": "MissingHelper.Format"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs-ext:M:System.Console.WriteLine(System.String)|App/ShopApp.cs:607",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs-ext:M:System.Console.WriteLine(System.String)",
+        "resolution": "External",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 607,
+          "length": 30,
+          "startLine": 25,
+          "startColumn": 9,
+          "endLine": 25,
+          "endColumn": 39
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Models.Customer.Describe|App/ShopApp.cs:712",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 712,
+          "length": 27,
+          "startLine": 28,
+          "startColumn": 16,
+          "endLine": 28,
+          "endColumn": 43
+        },
+        "candidates": [
+          "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+          "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe"
+        ],
+        "note": "virtual-dispatch"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)|App/ShopApp.cs:487",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 487,
+          "length": 26,
+          "startLine": 22,
+          "startColumn": 22,
+          "endLine": 22,
+          "endColumn": 48
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)|App/ShopApp.cs:474",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 474,
+          "length": 40,
+          "startLine": 22,
+          "startColumn": 9,
+          "endLine": 22,
+          "endColumn": 49
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)|App/ShopApp.cs:578",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 578,
+          "length": 19,
+          "startLine": 24,
+          "startColumn": 20,
+          "endLine": 24,
+          "endColumn": 39
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)|App/ShopApp.cs:537",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 537,
+          "length": 20,
+          "startLine": 23,
+          "startColumn": 22,
+          "endLine": 23,
+          "endColumn": 42
+        },
+        "candidates": [
+          "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)"
+        ],
+        "note": "virtual-dispatch"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.ShopApp.Helper.Ping|App/ShopApp.cs:682",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.ShopApp.Helper.Ping",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 682,
+          "length": 13,
+          "startLine": 27,
+          "startColumn": 9,
+          "endLine": 27,
+          "endColumn": 22
+        },
+        "candidates": []
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|T:Basic.Services.CustomerService|App/ShopApp.cs:443",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 443,
+          "length": 21,
+          "startLine": 21,
+          "startColumn": 24,
+          "endLine": 21,
+          "endColumn": 45
+        },
+        "candidates": [],
+        "note": "implicit-constructor"
+      },
+      {
+        "id": "Calls|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|T:Basic.ShopApp.Helper|App/ShopApp.cs:660",
+        "kind": "Calls",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|T:Basic.ShopApp.Helper",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 660,
+          "length": 12,
+          "startLine": 26,
+          "startColumn": 22,
+          "endLine": 26,
+          "endColumn": 34
+        },
+        "candidates": [],
+        "note": "implicit-constructor"
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Models.Address|cs:Basic.Fixture|file:Models/Customer.cs|Models/Customer.cs:1202",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Models.Address",
+        "targetId": "cs:Basic.Fixture|file:Models/Customer.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 1202,
+          "length": 35,
+          "startLine": 46,
+          "startColumn": 1,
+          "endLine": 46,
+          "endColumn": 36
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Models.Customer.Vip|cs:Basic.Fixture|file:Models/Customer.cs|Models/Customer.cs:785",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Models.Customer.Vip",
+        "targetId": "cs:Basic.Fixture|file:Models/Customer.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 785,
+          "length": 231,
+          "startLine": 27,
+          "startColumn": 5,
+          "endLine": 34,
+          "endColumn": 6
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Models.CustomerKind|cs:Basic.Fixture|file:Models/Customer.cs|Models/Customer.cs:1062",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Models.CustomerKind",
+        "targetId": "cs:Basic.Fixture|file:Models/Customer.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 1062,
+          "length": 55,
+          "startLine": 38,
+          "startColumn": 1,
+          "endLine": 42,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Models.Customer|cs:Basic.Fixture|file:Models/Customer.cs|Models/Customer.cs:136",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "targetId": "cs:Basic.Fixture|file:Models/Customer.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 136,
+          "length": 882,
+          "startLine": 5,
+          "startColumn": 1,
+          "endLine": 35,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Services.CustomerService|cs:Basic.Fixture|file:Services/CustomerService.Export.cs|Services/CustomerService.Export.cs:71",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "targetId": "cs:Basic.Fixture|file:Services/CustomerService.Export.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 71,
+          "length": 426,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 17,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Services.CustomerService|cs:Basic.Fixture|file:Services/CustomerService.cs|Services/CustomerService.cs:99",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "targetId": "cs:Basic.Fixture|file:Services/CustomerService.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 99,
+          "length": 985,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 36,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Services.Extensions|cs:Basic.Fixture|file:Infrastructure/Extensions.cs|Infrastructure/Extensions.cs:108",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Services.Extensions",
+        "targetId": "cs:Basic.Fixture|file:Infrastructure/Extensions.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 108,
+          "length": 562,
+          "startLine": 4,
+          "startColumn": 1,
+          "endLine": 14,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.Services.ICustomerService|cs:Basic.Fixture|file:Services/ICustomerService.cs|Services/ICustomerService.cs:88",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Services.ICustomerService",
+        "targetId": "cs:Basic.Fixture|file:Services/ICustomerService.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/ICustomerService.cs",
+          "start": 88,
+          "length": 524,
+          "startLine": 6,
+          "startColumn": 1,
+          "endLine": 20,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.ShopApp.Helper|cs:Basic.Fixture|file:App/ShopApp.cs|App/ShopApp.cs:879",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.ShopApp.Helper",
+        "targetId": "cs:Basic.Fixture|file:App/ShopApp.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 879,
+          "length": 70,
+          "startLine": 33,
+          "startColumn": 5,
+          "endLine": 36,
+          "endColumn": 6
+        },
+        "candidates": []
+      },
+      {
+        "id": "DeclaredIn|cs:Basic.Fixture|T:Basic.ShopApp|cs:Basic.Fixture|file:App/ShopApp.cs|App/ShopApp.cs:109",
+        "kind": "DeclaredIn",
+        "sourceId": "cs:Basic.Fixture|T:Basic.ShopApp",
+        "targetId": "cs:Basic.Fixture|file:App/ShopApp.cs",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 109,
+          "length": 842,
+          "startLine": 7,
+          "startColumn": 1,
+          "endLine": 37,
+          "endColumn": 2
+        },
+        "candidates": []
+      },
+      {
+        "id": "Implements|cs:Basic.Fixture|T:Basic.Services.CustomerService|cs:Basic.Fixture|T:Basic.Services.ICustomerService|Services/CustomerService.cs:138",
+        "kind": "Implements",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Services.CustomerService",
+        "targetId": "cs:Basic.Fixture|T:Basic.Services.ICustomerService",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 138,
+          "length": 16,
+          "startLine": 6,
+          "startColumn": 40,
+          "endLine": 6,
+          "endColumn": 56
+        },
+        "candidates": []
+      },
+      {
+        "id": "Inherits|cs:Basic.Fixture|T:Basic.Models.Customer.Vip|cs:Basic.Fixture|T:Basic.Models.Customer|Models/Customer.cs:811",
+        "kind": "Inherits",
+        "sourceId": "cs:Basic.Fixture|T:Basic.Models.Customer.Vip",
+        "targetId": "cs:Basic.Fixture|T:Basic.Models.Customer",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 811,
+          "length": 8,
+          "startLine": 27,
+          "startColumn": 31,
+          "endLine": 27,
+          "endColumn": 39
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)|cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)#param:id|Models/Customer.cs:899",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)#param:id",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 899,
+          "length": 2,
+          "startLine": 30,
+          "startColumn": 48,
+          "endLine": 30,
+          "endColumn": 50
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)|cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)#param:name|Models/Customer.cs:903",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)#param:name",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 903,
+          "length": 4,
+          "startLine": 30,
+          "startColumn": 52,
+          "endLine": 30,
+          "endColumn": 56
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value|Services/CustomerService.cs:758",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 758,
+          "length": 4,
+          "startLine": 27,
+          "startColumn": 67,
+          "endLine": 27,
+          "endColumn": 71
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value|Services/CustomerService.cs:1037",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1037,
+          "length": 5,
+          "startLine": 35,
+          "startColumn": 84,
+          "endLine": 35,
+          "endColumn": 89
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value|Services/CustomerService.cs:1075",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#param:value",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1075,
+          "length": 5,
+          "startLine": 35,
+          "startColumn": 122,
+          "endLine": 35,
+          "endColumn": 127
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)|cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)#param:id|Infrastructure/Extensions.cs:597",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)#param:id",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 597,
+          "length": 2,
+          "startLine": 13,
+          "startColumn": 25,
+          "endLine": 13,
+          "endColumn": 27
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)#param:id|App/ShopApp.cs:504",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)#param:id",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 504,
+          "length": 1,
+          "startLine": 22,
+          "startColumn": 39,
+          "endLine": 22,
+          "endColumn": 40
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)#param:name|App/ShopApp.cs:507",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.#ctor(System.Int32,System.String)#param:name",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 507,
+          "length": 5,
+          "startLine": 22,
+          "startColumn": 42,
+          "endLine": 22,
+          "endColumn": 47
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)#param:customer|App/ShopApp.cs:487",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)#param:customer",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 487,
+          "length": 26,
+          "startLine": 22,
+          "startColumn": 22,
+          "endLine": 22,
+          "endColumn": 48
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#param:id|App/ShopApp.cs:595",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#param:id",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 595,
+          "length": 1,
+          "startLine": 24,
+          "startColumn": 37,
+          "endLine": 24,
+          "endColumn": 38
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#param:service|App/ShopApp.cs:578",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#param:service",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 578,
+          "length": 8,
+          "startLine": 24,
+          "startColumn": 20,
+          "endLine": 24,
+          "endColumn": 28
+        },
+        "candidates": []
+      },
+      {
+        "id": "PassesArgument|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)#param:name|App/ShopApp.cs:551",
+        "kind": "PassesArgument",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)#param:name",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 551,
+          "length": 5,
+          "startLine": 23,
+          "startColumn": 36,
+          "endLine": 23,
+          "endColumn": 41
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Models.Customer.Describe|cs:Basic.Fixture|P:Basic.Models.Customer.Id|Models/Customer.cs:711",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Id",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 711,
+          "length": 2,
+          "startLine": 24,
+          "startColumn": 44,
+          "endLine": 24,
+          "endColumn": 46
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Models.Customer.Describe|cs:Basic.Fixture|P:Basic.Models.Customer.Name|Models/Customer.cs:717",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Name",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 717,
+          "length": 4,
+          "startLine": 24,
+          "startColumn": 50,
+          "endLine": 24,
+          "endColumn": 54
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)|cs:Basic.Fixture|F:Basic.Services.CustomerService._customers|Services/CustomerService.cs:859",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Add(Basic.Models.Customer)",
+        "targetId": "cs:Basic.Fixture|F:Basic.Services.CustomerService._customers",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 859,
+          "length": 10,
+          "startLine": 31,
+          "startColumn": 43,
+          "endLine": 31,
+          "endColumn": 53
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Services.CustomerService.Export|cs:Basic.Fixture|F:Basic.Services.CustomerService._customers|Services/CustomerService.Export.cs:300",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export",
+        "targetId": "cs:Basic.Fixture|F:Basic.Services.CustomerService._customers",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 300,
+          "length": 10,
+          "startLine": 10,
+          "startColumn": 59,
+          "endLine": 10,
+          "endColumn": 69
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)|cs:Basic.Fixture|F:Basic.Services.CustomerService._customers|Services/CustomerService.cs:367",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "targetId": "cs:Basic.Fixture|F:Basic.Services.CustomerService._customers",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 367,
+          "length": 10,
+          "startLine": 16,
+          "startColumn": 21,
+          "endLine": 16,
+          "endColumn": 31
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)|cs:Basic.Fixture|P:Basic.Models.Customer.Id|Services/CustomerService.cs:400",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.Int32)",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Id",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 400,
+          "length": 2,
+          "startLine": 16,
+          "startColumn": 54,
+          "endLine": 16,
+          "endColumn": 56
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs:Basic.Fixture|F:Basic.Services.CustomerService._customers|Services/CustomerService.cs:707",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs:Basic.Fixture|F:Basic.Services.CustomerService._customers",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 707,
+          "length": 10,
+          "startLine": 27,
+          "startColumn": 16,
+          "endLine": 27,
+          "endColumn": 26
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|cs:Basic.Fixture|P:Basic.Models.Customer.Name|Services/CustomerService.cs:740",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Name",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 740,
+          "length": 4,
+          "startLine": 27,
+          "startColumn": 49,
+          "endLine": 27,
+          "endColumn": 53
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)|cs:Basic.Fixture|F:Basic.ShopApp._service|App/ShopApp.cs:312",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)",
+        "targetId": "cs:Basic.Fixture|F:Basic.ShopApp._service",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 312,
+          "length": 8,
+          "startLine": 15,
+          "startColumn": 9,
+          "endLine": 15,
+          "endColumn": 17
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)|cs:Basic.Fixture|P:Basic.Models.Customer.Name|App/ShopApp.cs:867",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.OnFound(System.Object,Basic.Models.Customer)",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Name",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 867,
+          "length": 4,
+          "startLine": 31,
+          "startColumn": 91,
+          "endLine": 31,
+          "endColumn": 95
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|F:Basic.ShopApp._service|App/ShopApp.cs:537",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|F:Basic.ShopApp._service",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 537,
+          "length": 8,
+          "startLine": 23,
+          "startColumn": 22,
+          "endLine": 23,
+          "endColumn": 30
+        },
+        "candidates": []
+      },
+      {
+        "id": "Reads|cs:Basic.Fixture|M:Basic.ShopApp.Run|cs:Basic.Fixture|F:Basic.ShopApp._service|App/ShopApp.cs:578",
+        "kind": "Reads",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "targetId": "cs:Basic.Fixture|F:Basic.ShopApp._service",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 578,
+          "length": 8,
+          "startLine": 24,
+          "startColumn": 20,
+          "endLine": 24,
+          "endColumn": 28
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Models.Customer.Describe#return|cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe|Models/Customer.cs:994",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.Models.Customer.Vip.Describe",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 994,
+          "length": 15,
+          "startLine": 33,
+          "startColumn": 55,
+          "endLine": 33,
+          "endColumn": 70
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Models.Customer.Describe#return|cs:Basic.Fixture|M:Basic.ShopApp.Run|App/ShopApp.cs:712",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.Describe#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 712,
+          "length": 27,
+          "startLine": 28,
+          "startColumn": 16,
+          "endLine": 28,
+          "endColumn": 43
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.CustomerService.Export#return|cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)|Services/CustomerService.Export.cs:475",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Export#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.SaveAsync(System.String,System.Threading.CancellationToken)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 475,
+          "length": 8,
+          "startLine": 15,
+          "startColumn": 44,
+          "endLine": 15,
+          "endColumn": 52
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return|cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)|Services/CustomerService.cs:748",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Find(System.String)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 748,
+          "length": 15,
+          "startLine": 27,
+          "startColumn": 57,
+          "endLine": 27,
+          "endColumn": 72
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|Services/CustomerService.cs:1027",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1027,
+          "length": 16,
+          "startLine": 35,
+          "startColumn": 74,
+          "endLine": 35,
+          "endColumn": 90
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return|cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)|Services/CustomerService.cs:1065",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String)#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.CustomerService.Normalize(System.String,System.Boolean)",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Services/CustomerService.cs",
+          "start": 1065,
+          "length": 16,
+          "startLine": 35,
+          "startColumn": 112,
+          "endLine": 35,
+          "endColumn": 128
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#return|cs:Basic.Fixture|M:Basic.ShopApp.Run|App/ShopApp.cs:578",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 578,
+          "length": 19,
+          "startLine": 24,
+          "startColumn": 20,
+          "endLine": 24,
+          "endColumn": 39
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)#return|cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)|Infrastructure/Extensions.cs:584",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.Int32)#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.Services.Extensions.Require``1(``0,System.Int32)",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Infrastructure/Extensions.cs",
+          "start": 584,
+          "length": 16,
+          "startLine": 13,
+          "startColumn": 12,
+          "endLine": 13,
+          "endColumn": 28
+        },
+        "candidates": []
+      },
+      {
+        "id": "ReturnsTo|cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)#return|cs:Basic.Fixture|M:Basic.ShopApp.Run|App/ShopApp.cs:537",
+        "kind": "ReturnsTo",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Services.ICustomerService.Find(System.String)#return",
+        "targetId": "cs:Basic.Fixture|M:Basic.ShopApp.Run",
+        "resolution": "Candidate",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 537,
+          "length": 20,
+          "startLine": 23,
+          "startColumn": 22,
+          "endLine": 23,
+          "endColumn": 42
+        },
+        "candidates": []
+      },
+      {
+        "id": "Writes|cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)|cs:Basic.Fixture|P:Basic.Models.Customer.Id|Models/Customer.cs:363",
+        "kind": "Writes",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Id",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 363,
+          "length": 2,
+          "startLine": 12,
+          "startColumn": 9,
+          "endLine": 12,
+          "endColumn": 11
+        },
+        "candidates": []
+      },
+      {
+        "id": "Writes|cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)|cs:Basic.Fixture|P:Basic.Models.Customer.Name|Models/Customer.cs:380",
+        "kind": "Writes",
+        "sourceId": "cs:Basic.Fixture|M:Basic.Models.Customer.#ctor(System.Int32,System.String)",
+        "targetId": "cs:Basic.Fixture|P:Basic.Models.Customer.Name",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "Models/Customer.cs",
+          "start": 380,
+          "length": 4,
+          "startLine": 13,
+          "startColumn": 9,
+          "endLine": 13,
+          "endColumn": 13
+        },
+        "candidates": []
+      },
+      {
+        "id": "Writes|cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)|cs:Basic.Fixture|F:Basic.ShopApp._service|App/ShopApp.cs:284",
+        "kind": "Writes",
+        "sourceId": "cs:Basic.Fixture|M:Basic.ShopApp.#ctor(Basic.Services.ICustomerService)",
+        "targetId": "cs:Basic.Fixture|F:Basic.ShopApp._service",
+        "resolution": "Exact",
+        "evidence": "SymbolBinding",
+        "site": {
+          "path": "App/ShopApp.cs",
+          "start": 284,
+          "length": 8,
+          "startLine": 14,
+          "startColumn": 9,
+          "endLine": 14,
+          "endColumn": 17
+        },
+        "candidates": []
+      }
+    ],
+    "diagnostics": [
+      {
+        "severity": "Warning",
+        "code": "CL0103",
+        "message": "PackageReference 'Newtonsoft.Json' is not resolved at Tier 0; its types are reported as unresolved"
+      },
+      {
+        "severity": "Info",
+        "code": "CL0108",
+        "message": "Implicit global usings synthesized from Microsoft.NET.Sdk defaults"
+      },
+      {
+        "severity": "Warning",
+        "code": "CS0103",
+        "message": "The name 'MissingHelper' does not exist in the current context",
+        "span": {
+          "path": "App/ShopApp.cs",
+          "start": 742,
+          "length": 13,
+          "startLine": 28,
+          "startColumn": 46,
+          "endLine": 28,
+          "endColumn": 59
+        }
+      },
+      {
+        "severity": "Warning",
+        "code": "CS0246",
+        "message": "The type or namespace name 'Newtonsoft' could not be found (are you missing a using directive or an assembly reference?)",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 26,
+          "length": 10,
+          "startLine": 2,
+          "startColumn": 7,
+          "endLine": 2,
+          "endColumn": 17
+        }
+      },
+      {
+        "severity": "Warning",
+        "code": "CS0103",
+        "message": "The name 'JsonConvert' does not exist in the current context",
+        "span": {
+          "path": "Services/CustomerService.Export.cs",
+          "start": 272,
+          "length": 11,
+          "startLine": 10,
+          "startColumn": 31,
+          "endLine": 10,
+          "endColumn": 42
+        }
+      }
+    ]
+  },
+  "sources": {
+    "Services/CustomerService.cs": "using Basic.Models;\n\nnamespace Basic.Services;\n\n/// <summary>In-memory customer service.</summary>\npublic partial class CustomerService : ICustomerService\n{\n    private readonly List<Customer> _customers = new();\n\n    /// <inheritdoc/>\n    public event EventHandler<Customer>? Found;\n\n    /// <inheritdoc/>\n    public Customer? Find(int id)\n    {\n        var match = _customers.FirstOrDefault(c => c.Id == id);\n        if (match is not null)\n            Found?.Invoke(this, match);\n        return match;\n    }\n\n    /// <inheritdoc/>\n    public Customer? Find(string name)\n    {\n        if (string.IsNullOrWhiteSpace(name))\n            throw new ArgumentException(\"Empty name\", nameof(name));\n        return _customers.FirstOrDefault(c => c.Name == Normalize(name));\n    }\n\n    /// <summary>Adds a customer.</summary>\n    public void Add(Customer customer) => _customers.Add(customer);\n\n    private static string Normalize(string value) => value.Trim();\n\n    private static string Normalize(string value, bool upper) => upper ? Normalize(value).ToUpperInvariant() : Normalize(value);\n}\n",
+    "Services/ICustomerService.cs": "using Basic.Models;\n\nnamespace Basic.Services;\n\n/// <summary>Finds customers.</summary>\npublic interface ICustomerService\n{\n    /// <summary>Finds a customer by id.</summary>\n    /// <param name=\"id\">The id.</param>\n    /// <returns>The customer, or null.</returns>\n    Customer? Find(int id);\n\n    /// <summary>Finds a customer by name.</summary>\n    /// <param name=\"name\">The name.</param>\n    /// <exception cref=\"System.ArgumentException\">The name is empty.</exception>\n    Customer? Find(string name);\n\n    /// <summary>Raised when a customer was found.</summary>\n    event EventHandler<Customer>? Found;\n}\n",
+    "Models/Customer.cs": "namespace Basic.Models;\n\n/// <summary>A customer of the shop.</summary>\n/// <remarks>Immutable except for <see cref=\"Name\"/>.</remarks>\npublic class Customer\n{\n    /// <summary>Creates a customer.</summary>\n    /// <param name=\"id\">Unique identifier.</param>\n    /// <param name=\"name\">Display name.</param>\n    public Customer(int id, string name)\n    {\n        Id = id;\n        Name = name;\n    }\n\n    /// <summary>Unique identifier.</summary>\n    public int Id { get; }\n\n    /// <summary>Display name; may be renamed.</summary>\n    public string Name { get; set; }\n\n    /// <summary>Describes the customer.</summary>\n    /// <returns>A short description.</returns>\n    public virtual string Describe() => $\"{Id}: {Name}\";\n\n    /// <summary>A customer with a discount.</summary>\n    public sealed class Vip : Customer\n    {\n        /// <inheritdoc/>\n        public Vip(int id, string name) : base(id, name) { }\n\n        /// <inheritdoc/>\n        public override string Describe() => \"VIP \" + base.Describe();\n    }\n}\n\n/// <summary>Customer category.</summary>\npublic enum CustomerKind\n{\n    Regular,\n    Business,\n}\n\n/// <summary>A postal address.</summary>\n/// <param name=\"City\">City name.</param>\npublic record Address(string City);\n",
+    "App/ShopApp.cs": "using Basic.Models;\nusing Basic.Services;\n\nnamespace Basic;\n\n/// <summary>Entry point of the shop.</summary>\npublic class ShopApp\n{\n    private readonly ICustomerService _service;\n\n    /// <summary>Creates the app.</summary>\n    public ShopApp(ICustomerService service)\n    {\n        _service = service;\n        _service.Found += OnFound;\n    }\n\n    /// <summary>Runs one lookup.</summary>\n    public string Run()\n    {\n        var concrete = new CustomerService();\n        concrete.Add(new Customer.Vip(1, \"Ada\"));\n        var byName = _service.Find(\"Ada\");\n        var byId = _service.Require(1);\n        Console.WriteLine(nameof(Run));\n        var helper = new Helper();\n        helper.Ping();\n        return (byName ?? byId).Describe() + MissingHelper.Format(byId);\n    }\n\n    private void OnFound(object? sender, Customer customer) => Console.WriteLine(customer.Name);\n\n    private sealed class Helper\n    {\n        public void Ping() { }\n    }\n}\n",
+    "Services/CustomerService.Export.cs": "using Basic.Models;\nusing Newtonsoft.Json;\n\nnamespace Basic.Services;\n\npublic partial class CustomerService\n{\n    /// <summary>Exports all customers as JSON.</summary>\n    /// <remarks>Uses a package that is not resolved at Tier 0.</remarks>\n    public string Export() => JsonConvert.SerializeObject(_customers);\n\n    /// <summary>Saves the export.</summary>\n    public async Task SaveAsync(string path, CancellationToken ct)\n    {\n        await File.WriteAllTextAsync(path, Export(), ct);\n    }\n}\n",
+    "Infrastructure/Extensions.cs": "namespace Basic.Services;\n\n/// <summary>Helpers that live in another folder than their namespace.</summary>\npublic static class Extensions\n{\n    /// <summary>Finds a customer or throws.</summary>\n    /// <typeparam name=\"TService\">The service type.</typeparam>\n    /// <param name=\"service\">The service.</param>\n    /// <param name=\"id\">The id.</param>\n    /// <exception cref=\"InvalidOperationException\">No customer has this id.</exception>\n    public static Basic.Models.Customer Require<TService>(this TService service, int id)\n        where TService : ICustomerService\n        => service.Find(id) ?? throw new InvalidOperationException($\"Customer {id} not found\");\n}\n"
+  }
+}
